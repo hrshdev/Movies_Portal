@@ -50,7 +50,7 @@ function Footer() {
 
         {/* Gmail */}
         <a 
-          href="mailto:hrshdev.work@gmail.com" 
+          href="mailto:vadivelharson123@gmail.com" 
           className="footer-link" 
           aria-label="Gmail"
         >
