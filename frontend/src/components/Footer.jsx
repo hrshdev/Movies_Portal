@@ -37,7 +37,7 @@ function Footer() {
 
         {/* Website */}
         <a 
-          href="https://hrshdev.pages.dev/" 
+          href="https://hrshdev.vercel.app/" 
           target="_blank" 
           rel="noopener noreferrer" 
           className="footer-link" 
